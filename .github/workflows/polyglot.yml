@@ -432,7 +432,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           channel: stable
           flutter-version: '3.47.0'
@@ -450,7 +450,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           channel: stable
           flutter-version: '3.47.0'
